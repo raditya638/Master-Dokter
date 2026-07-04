@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Master Data Dokter"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <EditText
+            android:id="@+id/etIdDokter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID Dokter"
+            android:visibility="gone"
+            android:textColor="#000000"
+            android:enabled="false"/>
+
+        <EditText
+            android:id="@+id/etNamaDokter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama Dokter"
+            android:textColor="#000000"
+            android:visibility="visible" />
+
+        <EditText
+            android:id="@+id/etSpesialis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Spesialis"
+            android:textColor="#000000"/>
+
+        <EditText
+            android:id="@+id/etPoli"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Poli"
+            android:textColor="#000000"/>
+
+        <EditText
+            android:id="@+id/etHari"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Hari Praktik"
+            android:textColor="#000000"/>
+
+        <EditText
+            android:id="@+id/etJamPraktek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Jam Praktik"
+            android:textColor="#000000" />
+
+        <Button
+            android:id="@+id/btnSimpan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simpan"/>
+
+        <Button
+            android:id="@+id/btnUbah"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ubah"/>
+
+        <Button
+            android:id="@+id/btnHapus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hapus"/>
+
+        <Button
+            android:id="@+id/btnKelolaBooking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kelola Booking"
+            android:backgroundTint="#673AB7"/>
+
+        <ListView
+            android:id="@+id/listDokter"
+            android:layout_width="match_parent"
+            android:layout_height="400dp"
+            android:layout_marginTop="15dp"/>
+    </LinearLayout>
+</ScrollView>
